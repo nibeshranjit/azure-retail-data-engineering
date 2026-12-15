@@ -6,7 +6,7 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"Filename": {
+			"FileName": {
 				"type": "string"
 			}
 		},
