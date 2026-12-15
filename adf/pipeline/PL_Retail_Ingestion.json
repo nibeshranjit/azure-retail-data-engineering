@@ -1,0 +1,7 @@
+{
+	"name": "PL_Retail_Ingestion",
+	"properties": {
+		"description": "Dynamically discover and ingest retail CSV files from the Bronze layer",
+		"annotations": []
+	}
+}
