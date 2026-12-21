@@ -1,0 +1,11 @@
+{
+	"name": "LS_ADLS_Retail",
+	"properties": {
+		"description": "Connection to retail data lake storage",
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://stretailnibesh11.dfs.core.windows.net/"
+		}
+	}
+}
